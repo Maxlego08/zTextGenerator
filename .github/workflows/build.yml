@@ -21,6 +21,7 @@ jobs:
     uses: GroupeZ-dev/actions/.github/workflows/build.yml@main
     with:
       project-name: "zTextGenerator"
+      java-version: "21"
       publish: true
       project-to-publish: "API:publish"
       discord-avatar-url: "https://img.groupez.dev/ztextgenerator/logo.jpg"
